@@ -1,0 +1,6 @@
+interface:
+  display_name: "范文拆解与对标更新"
+  short_description: "拆解用户自己的参考范文，归档本地来源记忆并增量维护唯一的写作对标手册"
+  default_prompt: "使用 $triad-benchmark 拆解我上传或粘贴的范文，将来源与笔记存入本地记忆库并更新对标手册。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "三手册章节写作"
+  short_description: "依三份独立手册写改任意论文章节，保留原始证据并隔离全部编辑说明"
+  default_prompt: "使用 $triad-write 按三手册处理我提供的章节素材，正文与补充声明分开交付。"
+policy:
+  allow_implicit_invocation: true

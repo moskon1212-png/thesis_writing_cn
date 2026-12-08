@@ -1,0 +1,6 @@
+interface:
+  display_name: "审稿修订与定稿"
+  short_description: "依据采纳的意见和真实补证修订稿件，同步跨章节关联并隔离修改对照表"
+  default_prompt: "使用 $triad-revise 按我采纳的意见和补证素材修订原稿，修改对照表只放独立补充声明。"
+policy:
+  allow_implicit_invocation: true

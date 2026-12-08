@@ -1,0 +1,6 @@
+interface:
+  display_name: "七维盲审排雷"
+  short_description: "在不继承写作历史的独立上下文中按七个维度审查论文并分级列出问题"
+  default_prompt: "使用 $triad-blind-review 对当前稿件做隔离的七维盲审，只报告问题，不修改正文。"
+policy:
+  allow_implicit_invocation: true

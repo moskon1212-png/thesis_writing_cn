@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "bundle_version": "1.1.0",
+  "manuals": {
+    "benchmark": {
+      "path": "manuals/写作对标手册.md",
+      "version": 0,
+      "state": "pending",
+      "sha256": "cbf97cb3e1ebd5a39da31b05c002096275229fe582a2f64f3d9be9fdb73ab3b0",
+      "updated_at": "2026-12-07T22:31:17.782742+00:00"
+    },
+    "theory": {
+      "path": "manuals/写作理论手册.md",
+      "version": 1,
+      "state": "ready",
+      "sha256": "8a15d6b7d27606d0eaabbb7e3debbd90cee68a5e3df99fa59724e548509280cb",
+      "updated_at": "2026-12-07T22:31:17.782742+00:00"
+    },
+    "logic": {
+      "path": "manuals/写作逻辑与技巧手册.md",
+      "version": 1,
+      "state": "ready",
+      "sha256": "ade17f26a47c5ed62f518d102ce2a3e950525041fd166d3952451b72d32f18a8",
+      "updated_at": "2026-12-07T22:31:17.782742+00:00"
+    }
+  }
+}

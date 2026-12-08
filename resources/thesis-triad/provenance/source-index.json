@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "source_path": "论文写作三手册体系.md",
+  "source_sha256": "78d153516fff14578b38f29b7adea9b4e1ca2cdd87662c0a2b9a4e1b9fa930cb",
+  "extraction": "Exact UTF-8 bytes between the Markdown fence lines; no added frontmatter or reformatted text.",
+  "blocks": {
+    "theory": {
+      "byte_start": 7599,
+      "byte_end_exclusive": 14006,
+      "sha256": "8a15d6b7d27606d0eaabbb7e3debbd90cee68a5e3df99fa59724e548509280cb"
+    },
+    "logic": {
+      "byte_start": 14299,
+      "byte_end_exclusive": 16761,
+      "sha256": "ade17f26a47c5ed62f518d102ce2a3e950525041fd166d3952451b72d32f18a8"
+    }
+  },
+  "registered_at": "2026-12-07T22:31:17.782742+00:00",
+  "distribution_note": "保留来源名称和内容指纹；不随包分发原始个人文件、路径或研究素材。"
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+backups/
+work/
+resources/thesis-triad/memory/sources/
+resources/thesis-triad/memory/notes/
+*.aiff
+*.wav
+*.mp4

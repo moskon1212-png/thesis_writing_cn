@@ -1,0 +1,6 @@
+interface:
+  display_name: "三手册任务编排"
+  short_description: "按任务依赖编排范文更新、章节写改、独立盲审和定稿导出，保留原始素材"
+  default_prompt: "使用 $thesis-triad 按我的原始要求串联所需步骤，保留三份独立手册和纯净正文交付。"
+policy:
+  allow_implicit_invocation: true
